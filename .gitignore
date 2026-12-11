@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+DerivedData/
+xcuserdata/
+*.mobileprovision
+*.p12
+*.p8
+*.ipa
+*.xcarchive
+/Models/*
+!/Models/README.md

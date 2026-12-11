@@ -1,0 +1,288 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B4E16E1AB0F016E336853D2 /* App/CaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35A601A13A70B3CD7A96A6B7 /* App/CaptureView.swift */; };
+		10FF9087B77962747FDCE8D1 /* Core/Yolo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94DA34DDCDC4A2D821FA171B /* Core/Yolo.swift */; };
+		1471D43E6020A0532158FCE3 /* Core/Inference.swift in Sources */ = {isa = PBXBuildFile; fileRef = 538DB6B04F4076ABDEA07BCC /* Core/Inference.swift */; };
+		15D4A1FECC72CACA1AA6193C /* Core/Fields.swift in Sources */ = {isa = PBXBuildFile; fileRef = 428CE61679EB5D4F13A92BC6 /* Core/Fields.swift */; };
+		1E5A84FC6A0DC19FEC55EDB2 /* Core/Records.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DEA6CBC3A462F0D7326B042 /* Core/Records.swift */; };
+		2B28212328C78476E4CADEF5 /* Core/Walk.swift in Sources */ = {isa = PBXBuildFile; fileRef = C19A6BD23A364D81BD71685F /* Core/Walk.swift */; };
+		33713629230AE154FED9680F /* Core/EngineSound.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFAA8BBEF032F4A376E7A939 /* Core/EngineSound.swift */; };
+		4F0AA52D656A3D75867F784B /* onnxruntime in Frameworks */ = {isa = PBXBuildFile; productRef = F99CB097DAFB32161A20527C /* onnxruntime */; };
+		6397FBD0E502C9E207A953C5 /* Core/Autofill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F547A54972FBA994C034CB7 /* Core/Autofill.swift */; };
+		7FF7EBB181420F3DD2EA0C77 /* Core/Export.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAD4CBEC4551C0DF6DCD0466 /* Core/Export.swift */; };
+		9DA25A9A463C611CFE0A0415 /* App/Cabinet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D1FA239F3976D64D1D8C4E1 /* App/Cabinet.swift */; };
+		A7A000000000000000000002 /* App/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A7A000000000000000000001 /* App/Assets.xcassets */; };
+		A7A000000000000000000004 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A7A000000000000000000003 /* PrivacyInfo.xcprivacy */; };
+		CBAF0A70BE5BBCDC0AFDDAF8 /* Models in Resources */ = {isa = PBXBuildFile; fileRef = 87DF60DE337FB58864343E39 /* Models */; };
+		E1FDEF7269BA47C70BE9047E /* App/Report.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCB7506DF353C7651772AD0D /* App/Report.swift */; };
+		E6EAE26428189F10D6FE97A5 /* Core/Plate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C610AC204EBB14D1BDAF864B /* Core/Plate.swift */; };
+		F0CF66E6BF856F77E1E82F8C /* App/Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86AEC3522CCD683B37F197DE /* App/Camera.swift */; };
+		FDD73B80BD0406B9F1D20619 /* Core/DocumentParsers.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB44E2C17CF46B43040F9519 /* Core/DocumentParsers.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0D1FA239F3976D64D1D8C4E1 /* App/Cabinet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Cabinet.swift; sourceTree = "<group>"; };
+		2DEA6CBC3A462F0D7326B042 /* Core/Records.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Records.swift; sourceTree = "<group>"; };
+		35A601A13A70B3CD7A96A6B7 /* App/CaptureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/CaptureView.swift; sourceTree = "<group>"; };
+		428CE61679EB5D4F13A92BC6 /* Core/Fields.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Fields.swift; sourceTree = "<group>"; };
+		538DB6B04F4076ABDEA07BCC /* Core/Inference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Inference.swift; sourceTree = "<group>"; };
+		5F547A54972FBA994C034CB7 /* Core/Autofill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Autofill.swift; sourceTree = "<group>"; };
+		7B594B6DB375E1BF3F23CDD6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7D1043473D55BFA90E8530D3 /* Oko.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Oko.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		86AEC3522CCD683B37F197DE /* App/Camera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Camera.swift; sourceTree = "<group>"; };
+		87DF60DE337FB58864343E39 /* Models */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Models; sourceTree = "<group>"; };
+		94DA34DDCDC4A2D821FA171B /* Core/Yolo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Yolo.swift; sourceTree = "<group>"; };
+		A7A000000000000000000001 /* App/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = "<group>"; };
+		A7A000000000000000000003 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		BB44E2C17CF46B43040F9519 /* Core/DocumentParsers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/DocumentParsers.swift; sourceTree = "<group>"; };
+		C19A6BD23A364D81BD71685F /* Core/Walk.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Walk.swift; sourceTree = "<group>"; };
+		C610AC204EBB14D1BDAF864B /* Core/Plate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Plate.swift; sourceTree = "<group>"; };
+		CCB7506DF353C7651772AD0D /* App/Report.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/Report.swift; sourceTree = "<group>"; };
+		DAD4CBEC4551C0DF6DCD0466 /* Core/Export.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Export.swift; sourceTree = "<group>"; };
+		EFAA8BBEF032F4A376E7A939 /* Core/EngineSound.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/EngineSound.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AF39DD055C3EF8226FBE929D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F0AA52D656A3D75867F784B /* onnxruntime in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B28B7AF69320201D1CF206EB = {
+			isa = PBXGroup;
+			children = (
+				A7A000000000000000000001 /* App/Assets.xcassets */,
+				0D1FA239F3976D64D1D8C4E1 /* App/Cabinet.swift */,
+				86AEC3522CCD683B37F197DE /* App/Camera.swift */,
+				35A601A13A70B3CD7A96A6B7 /* App/CaptureView.swift */,
+				CCB7506DF353C7651772AD0D /* App/Report.swift */,
+				5F547A54972FBA994C034CB7 /* Core/Autofill.swift */,
+				BB44E2C17CF46B43040F9519 /* Core/DocumentParsers.swift */,
+				EFAA8BBEF032F4A376E7A939 /* Core/EngineSound.swift */,
+				DAD4CBEC4551C0DF6DCD0466 /* Core/Export.swift */,
+				428CE61679EB5D4F13A92BC6 /* Core/Fields.swift */,
+				538DB6B04F4076ABDEA07BCC /* Core/Inference.swift */,
+				C610AC204EBB14D1BDAF864B /* Core/Plate.swift */,
+				2DEA6CBC3A462F0D7326B042 /* Core/Records.swift */,
+				C19A6BD23A364D81BD71685F /* Core/Walk.swift */,
+				94DA34DDCDC4A2D821FA171B /* Core/Yolo.swift */,
+				87DF60DE337FB58864343E39 /* Models */,
+				7B594B6DB375E1BF3F23CDD6 /* Info.plist */,
+				A7A000000000000000000003 /* PrivacyInfo.xcprivacy */,
+				7D1043473D55BFA90E8530D3 /* Oko.app */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E8A3AD980EC179856012B7E /* Oko */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DBC1F132A3B6D94B1DF33607 /* Build configuration list for PBXNativeTarget "Oko" */;
+			buildPhases = (
+				2EB56BE3C2D93CDAB0C52E67 /* Sources */,
+				AF39DD055C3EF8226FBE929D /* Frameworks */,
+				8B0AD72DF5FB9B933D77B1AB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Oko;
+			packageProductDependencies = (
+				F99CB097DAFB32161A20527C /* onnxruntime */,
+			);
+			productName = Oko;
+			productReference = 7D1043473D55BFA90E8530D3 /* Oko.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		633579642D79D259F3001E4F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+			};
+			buildConfigurationList = FBD3510CED826C9DAA696E48 /* Build configuration list for PBXProject "Oko" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				ru,
+				en,
+				Base,
+			);
+			mainGroup = B28B7AF69320201D1CF206EB;
+			packageReferences = (
+				4FF15B936B8851E2CAA578B9 /* XCLocalSwiftPackageReference "Vendor/ORT" */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E8A3AD980EC179856012B7E /* Oko */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8B0AD72DF5FB9B933D77B1AB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7A000000000000000000002 /* App/Assets.xcassets in Resources */,
+				CBAF0A70BE5BBCDC0AFDDAF8 /* Models in Resources */,
+				A7A000000000000000000004 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2EB56BE3C2D93CDAB0C52E67 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9DA25A9A463C611CFE0A0415 /* App/Cabinet.swift in Sources */,
+				F0CF66E6BF856F77E1E82F8C /* App/Camera.swift in Sources */,
+				0B4E16E1AB0F016E336853D2 /* App/CaptureView.swift in Sources */,
+				E1FDEF7269BA47C70BE9047E /* App/Report.swift in Sources */,
+				6397FBD0E502C9E207A953C5 /* Core/Autofill.swift in Sources */,
+				FDD73B80BD0406B9F1D20619 /* Core/DocumentParsers.swift in Sources */,
+				33713629230AE154FED9680F /* Core/EngineSound.swift in Sources */,
+				7FF7EBB181420F3DD2EA0C77 /* Core/Export.swift in Sources */,
+				15D4A1FECC72CACA1AA6193C /* Core/Fields.swift in Sources */,
+				1471D43E6020A0532158FCE3 /* Core/Inference.swift in Sources */,
+				E6EAE26428189F10D6FE97A5 /* Core/Plate.swift in Sources */,
+				1E5A84FC6A0DC19FEC55EDB2 /* Core/Records.swift in Sources */,
+				2B28212328C78476E4CADEF5 /* Core/Walk.swift in Sources */,
+				10FF9087B77962747FDCE8D1 /* Core/Yolo.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		639A7CA24D39909E713B47F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.oko.inspections.local;
+				PRODUCT_NAME = Oko;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7082CC0B6FC1282FCEABD07A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.oko.inspections.local;
+				PRODUCT_NAME = Oko;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		89E1FD6268CC0F221A2BE178 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E6DE6C99132752C914FEF632 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_TESTABILITY = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DBC1F132A3B6D94B1DF33607 /* Build configuration list for PBXNativeTarget "Oko" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7082CC0B6FC1282FCEABD07A /* Debug */,
+				639A7CA24D39909E713B47F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FBD3510CED826C9DAA696E48 /* Build configuration list for PBXProject "Oko" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89E1FD6268CC0F221A2BE178 /* Debug */,
+				E6DE6C99132752C914FEF632 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		4FF15B936B8851E2CAA578B9 /* XCLocalSwiftPackageReference "Vendor/ORT" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Vendor/ORT;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F99CB097DAFB32161A20527C /* onnxruntime */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4FF15B936B8851E2CAA578B9 /* XCLocalSwiftPackageReference "Vendor/ORT" */;
+			productName = onnxruntime;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 633579642D79D259F3001E4F /* Project object */;
+}
